@@ -1,0 +1,24 @@
+From d20cb170e7fbb3cfcd7efbba029bc476acf0e38c Mon Sep 17 00:00:00 2001
+From: Anthony Green <green@moxielogic.com>
+Date: Wed, 23 Dec 2026 08:31:56 -0500
+Subject: [PATCH] Add support for Evergreen Common Lisp (EGCL)
+
+---
+ cltl2.lisp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/cltl2.lisp b/cltl2.lisp
+index aa7c548..84e6fef 100644
+--- a/cltl2.lisp
++++ b/cltl2.lisp
+@@ -6,6 +6,7 @@
+   (:nicknames #:cltl2)
+   (:use #:cl
+         #+sbcl #:sb-cltl2
++        #+egcl #:egcl-cltl2
+         #+openmcl #:ccl
+         #+cmu #:ext
+         #+clasp #:clasp-cltl2
+-- 
+2.56.1
+
